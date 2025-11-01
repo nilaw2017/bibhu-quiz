@@ -1,0 +1,252 @@
+:root {
+  --bg: #0f172a; /* slate-900 */
+  --card: #111827; /* gray-900 */
+  --muted: #9ca3af; /* gray-400 */
+  --text: #e5e7eb; /* gray-200 */
+  --accent: #3b82f6; /* blue-500 */
+  --accent-2: #22c55e; /* green-500 */
+  --warn: #ef4444; /* red-500 */
+  --soft: #1f2937; /* gray-800 */
+  --ring: #334155; /* slate-700 */
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: radial-gradient(
+    1200px 600px at 20% -10%,
+    #1e293b 0%,
+    var(--bg) 60%
+  );
+  color: var(--text);
+  font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+    "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+.topbar h1 {
+  font-size: clamp(22px, 3vw, 34px);
+  letter-spacing: 0.3px;
+  margin: 0;
+}
+
+.card {
+  background: linear-gradient(180deg, var(--card), #0b1220);
+  border: 1px solid var(--ring);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(4px);
+}
+
+.row {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+label {
+  font-weight: 600;
+}
+select,
+input[type="number"] {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--ring);
+  background: var(--soft);
+  color: var(--text);
+  outline: none;
+}
+select:focus,
+input[type="number"]:focus {
+  border-color: var(--accent);
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--ring);
+  background: var(--soft);
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.06s ease, background 0.2s ease, border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+.btn:hover {
+  transform: translateY(-1px);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn.primary {
+  background: var(--accent);
+  border-color: transparent;
+  color: #fff;
+}
+.btn.success {
+  background: var(--accent-2);
+  border-color: transparent;
+  color: #04120a;
+}
+.btn.outline {
+  background: transparent;
+}
+
+.hint {
+  color: var(--muted);
+  margin-top: 10px;
+}
+.error {
+  color: #fecaca;
+  background: #7f1d1d;
+  border: 1px solid #ef4444;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.quiz-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.badge {
+  background: #0b1220;
+  border: 1px solid var(--ring);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.progress {
+  flex: 1;
+  height: 10px;
+  background: #0b1220;
+  border: 1px solid var(--ring);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), #7c3aed);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.meta {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.question {
+  margin: 8px 0 12px;
+  font-size: clamp(18px, 2.2vw, 26px);
+}
+
+.options {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 10px;
+}
+.option {
+  background: #0b1220;
+  border: 1px solid var(--ring);
+  border-radius: 14px;
+  padding: 12px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.05s ease,
+    background 0.15s ease;
+  color: white;
+}
+.option:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.option.selected {
+  border-color: var(--accent);
+  background: #0e1a2e;
+}
+.option.correct {
+  border-color: var(--accent-2);
+  background: #0c2414;
+}
+.option.wrong {
+  border-color: var(--warn);
+  background: #2a1010;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.feedback {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 12px;
+}
+.feedback.ok {
+  background: #05270f;
+  border: 1px solid #16a34a;
+}
+.feedback.no {
+  background: #2a1010;
+  border: 1px solid #ef4444;
+}
+
+.footer {
+  text-align: center;
+  margin: 18px 0;
+  color: var(--muted);
+}
+
+.review {
+  margin-top: 14px;
+  background: #0b1220;
+  border: 1px solid var(--ring);
+  border-radius: 14px;
+  padding: 12px;
+}
+.review-item {
+  border: 1px dashed var(--ring);
+  border-radius: 12px;
+  padding: 10px;
+  margin: 10px 0;
+}
+.review-item h4 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+.review-item .pill {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #0b1220;
+  border: 1px solid var(--ring);
+  color: var(--muted);
+  font-size: 12px;
+  margin-right: 6px;
+}
