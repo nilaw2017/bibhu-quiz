@@ -70,8 +70,8 @@ let history = [];
 
 function groupLabel(g) {
   if (g === "1-3") return "Grades 1–3 • Simple";
-  if (g === "4-6") return "Grades 4–6 • General Knowledge";
-  return "Grades 7–10 • Logic + GK";
+  if (g === "4-7") return "Grades 4–7 • General Knowledge";
+  return "Grades 8–10 • Logic + GK";
 }
 
 function typeLabel(t) {
@@ -218,10 +218,10 @@ function showResults() {
 function validateQuestionsSchema(data) {
   if (!data || typeof data !== "object" || Array.isArray(data)) {
     throw new Error(
-      "Invalid questions.json: root must be an object with keys '1-3', '4-6', '7-10'.",
+      "Invalid questions.json: root must be an object with keys '1-3', '4-7', '8-10'.",
     );
   }
-  const groups = ["1-3", "4-6", "7-10"];
+  const groups = ["1-3", "4-7", "8-10"];
   for (const g of groups) {
     if (!(g in data)) {
       console.warn(`questions.json missing group '${g}'. Initializing as [].`);

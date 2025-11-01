@@ -53,14 +53,14 @@
       "type": "simple",
       "difficulty": "★★",
       "q": "Which day comes after Monday?",
-      "options": ["Sunday", "Tuesday", "Tuesday", "Friday"],
+      "options": ["Sunday", "Thursday", "Tuesday", "Friday"],
       "answerIndex": 2
     },
     {
       "type": "simple",
       "difficulty": "★",
       "q": "How many wheels does a bicycle have?",
-      "options": ["1", "2", "2", "3"],
+      "options": ["1", "4", "2", "3"],
       "answerIndex": 2
     },
     {
@@ -442,59 +442,2146 @@
       "answerIndex": 0
     }
   ],
-  "7-10": [
+  "4-7": [
     {
-      "type": "logic",
-      "difficulty": "★★★",
-      "q": "If all Bloops are Razzies and all Razzies are Lazzies, are all Bloops Lazzies?",
-      "options": ["Yes", "No", "Only some", "Cannot be determined"],
-      "answerIndex": 0
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which is the largest continent in the world?",
+      "options": ["Africa", "Asia", "Europe", "Australia"],
+      "answerIndex": 1
     },
     {
-      "type": "logic",
-      "difficulty": "★★★",
-      "q": "Find the next number: 2, 6, 12, 20, 30, __",
-      "options": ["36", "40", "42", "44"],
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the capital city of Nepal?",
+      "options": ["Pokhara", "Kathmandu", "Biratnagar", "Lalitpur"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which ocean is the biggest on Earth?",
+      "options": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
       "answerIndex": 2
     },
     {
-      "type": "logic",
-      "difficulty": "★★★",
-      "q": "A train travels 60 km in 1 hour. At the same speed, how far in 2.5 hours?",
-      "options": ["100 km", "120 km", "140 km", "150 km"],
+      "type": "simple",
+      "difficulty": "★",
+      "q": "In which country is Mount Everest located?",
+      "options": ["China", "Nepal", "India", "Japan"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the smallest country in Asia?",
+      "options": ["Bhutan", "Maldives", "Singapore", "Sri Lanka"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which is the longest river in the world?",
+      "options": ["Amazon", "Ganga", "Nile", "Yangtze"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the capital city of India?",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which direction does the sun rise from?",
+      "options": ["North", "South", "East", "West"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which animal is called the 'King of the Jungle'?",
+      "options": ["Tiger", "Lion", "Elephant", "Leopard"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "How many legs does a spider have?",
+      "options": ["6", "8", "10", "12"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What do pandas mainly eat?",
+      "options": ["Bamboo", "Grass", "Leaves", "Fish"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which is the fastest land animal?",
+      "options": ["Cheetah", "Tiger", "Horse", "Deer"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the largest mammal in the world?",
+      "options": ["Elephant", "Blue Whale", "Shark", "Giraffe"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which bird cannot fly but runs very fast?",
+      "options": ["Penguin", "Ostrich", "Peacock", "Hen"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What do bees make?",
+      "options": ["Milk", "Wax", "Honey", "Oil"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which planet is closest to the Sun?",
+      "options": ["Earth", "Mars", "Mercury", "Venus"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What gas do humans need to breathe?",
+      "options": ["Carbon dioxide", "Hydrogen", "Nitrogen", "Oxygen"],
       "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What do plants need to make their food?",
+      "options": ["Water, air, and sunlight", "Fire", "Soil only", "Wind"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who invented the light bulb?",
+      "options": [
+        "Thomas Edison",
+        "Isaac Newton",
+        "Albert Einstein",
+        "Galileo"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which part of our body helps us think?",
+      "options": ["Heart", "Brain", "Eyes", "Nose"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is H₂O commonly known as?",
+      "options": ["Water", "Salt", "Sugar", "Air"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What do you call frozen water?",
+      "options": ["Snow", "Ice", "Cloud", "Rain"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who was the first person to walk on the Moon?",
+      "options": [
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Rakesh Sharma",
+        "Buzz Aldrin"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What do we celebrate on December 25th?",
+      "options": ["New Year", "Christmas", "Easter", "Halloween"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "In which country did the Olympic Games begin?",
+      "options": ["China", "Greece", "Japan", "Italy"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the national flower of Japan?",
+      "options": ["Rose", "Cherry Blossom", "Lotus", "Sunflower"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who was the first king of Nepal?",
+      "options": ["Prithvi Narayan Shah", "Tribhuwan", "Gyanendra", "Mahendra"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "How many days are there in a leap year?",
+      "options": ["365", "364", "366", "367"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the currency of China?",
+      "options": ["Yen", "Dollar", "Yuan", "Won"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "How many colors are there in a rainbow?",
+      "options": ["5", "6", "7", "8"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is the capital city of Province No. 1?",
+      "options": ["Janakpur", "Hetauda", "Biratnagar", "Pokhara"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Who is the current President of Nepal (as of 2025)?",
+      "options": [
+        "Sher Bahadur Deuba",
+        "Ram Chandra Poudel",
+        "Pushpa Kamal Dahal",
+        "Bidya Devi Bhandari"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Who was the first female President of Nepal?",
+      "options": [
+        "Sushila Karki",
+        "Bidhya Devi Bhandari",
+        "Onsari Gharti Magar",
+        "Bina Magar"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is the national flower of Nepal?",
+      "options": ["Sunflower", "Lotus", "Rhododendron", "Jasmine"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Which mountain is the highest peak in the world?",
+      "options": ["K2", "Mount Everest", "Annapurna", "Lhotse"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "In which year was Nepal declared a federal democratic republic?",
+      "options": ["2005 A.D.", "2008 A.D.", "2010 A.D.", "2015 A.D."],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is the currency of Nepal?",
+      "options": ["Rupee", "Dollar", "Pound", "Yen"],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Who wrote the national anthem of Nepal?",
+      "options": [
+        "Laxmi Prasad Devkota",
+        "Byakul Maila",
+        "Bhupi Sherchan",
+        "Narayan Gopal"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What are the colors of the Nepali flag?",
+      "options": [
+        "Green and Red",
+        "Red and Blue",
+        "Blue and White",
+        "Orange and Yellow"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Which is the longest river in Nepal?",
+      "options": ["Koshi", "Gandaki", "Karnali", "Bagmati"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What are the three main geographical regions of Nepal?",
+      "options": [
+        "North, South, East",
+        "Mountain, Hill, Terai",
+        "Himal, Hill, River",
+        "East, West, Middle"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Which district is known as the 'Land of Yaks'?",
+      "options": ["Mustang", "Dolpa", "Taplejung", "Humla"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is the main source of water in rivers?",
+      "options": [
+        "Rainfall and melting snow",
+        "Wells",
+        "Seas",
+        "Underground rocks"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Name one national park and one conservation area of Nepal.",
+      "options": [
+        "Bardiya and Annapurna",
+        "Shivapuri and Rara",
+        "Koshi and Banke",
+        "Chitwan and Dhorpatan"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What are the main causes of air pollution in cities?",
+      "options": ["Clean water", "Plants", "Smoke and dust", "Mountains"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is global warming?",
+      "options": [
+        "Cooling of Earth",
+        "Increase in Earth's temperature",
+        "Making Earth flat",
+        "Growth of trees"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Why are forests called the 'green gold' of Nepal?",
+      "options": [
+        "Because trees are green",
+        "They look shiny",
+        "They give valuable resources",
+        "Because they are in the hills"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Who invented the light bulb?",
+      "options": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Thomas Edison",
+        "Galileo Galilei"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What gas do humans breathe in for survival?",
+      "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Helium"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What part of the plant makes food?",
+      "options": ["Root", "Stem", "Leaf", "Flower"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is the main function of the human brain?",
+      "options": [
+        "To pump blood",
+        "To digest food",
+        "To control body activities",
+        "To make blood"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Name any two sources of renewable energy.",
+      "options": [
+        "Solar and Wind",
+        "Coal and Gas",
+        "Petrol and Diesel",
+        "Plastic and Wood"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is the Earth's only natural satellite?",
+      "options": ["Sun", "Mars", "Moon", "Venus"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What device do we use to measure temperature?",
+      "options": ["Barometer", "Thermometer", "Speedometer", "Rain gauge"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Who was the founder of modern Nepal?",
+      "options": [
+        "King Tribhuvan",
+        "King Prithvi Narayan Shah",
+        "King Mahendra",
+        "Jung Bahadur Rana"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "In which month is Buddha Jayanti celebrated?",
+      "options": ["Baisakh", "Asar", "Kartik", "Chaitra"],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Name any two festivals celebrated by Hindus in Nepal.",
+      "options": [
+        "Dashain and Tihar",
+        "Eid and Christmas",
+        "Losar and Chhath",
+        "Maghe Sankranti and Holi"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Who is known as the Light of Asia?",
+      "options": ["Mahatma Gandhi", "Gautam Buddha", "Lord Krishna", "Araniko"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is the main language spoken in Nepal?",
+      "options": ["Newari", "Maithili", "Nepali", "English"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Which is the oldest temple of Nepal?",
+      "options": [
+        "Pashupatinath",
+        "Changu Narayan",
+        "Muktinath",
+        "Swayambhunath"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Which planet is known as the Red Planet?",
+      "options": ["Earth", "Jupiter", "Mars", "Venus"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Who was the first person to step on the Moon?",
+      "options": [
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Kalpana Chawla",
+        "Rakesh Sharma"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "What is the largest ocean in the world?",
+      "options": [
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Which animal is known as the 'Ship of the Desert'?",
+      "options": ["Horse", "Camel", "Elephant", "Donkey"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★★",
+      "q": "Which country is known as the Land of the Rising Sun?",
+      "options": ["China", "Japan", "Korea", "Thailand"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which planet is known as the Red Planet?",
+      "options": ["Earth", "Mars", "Jupiter", "Venus"],
+      "answerIndex": 1
     },
     {
       "type": "gk",
       "difficulty": "★★",
-      "q": "Who formulated the three laws of motion?",
+      "q": "Who was the first King of unified Nepal?",
       "options": [
-        "Albert Einstein",
+        "King Mahendra",
+        "King Prithvi Narayan Shah",
+        "King Tribhuvan",
+        "King Rana Bahadur Shah"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "What is the value of 12 × 8?",
+      "options": ["96", "84", "108", "88"],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which is the national bird of Nepal?",
+      "options": ["Crow", "Danphe (Lophophorus)", "Peacock", "Sparrow"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "What gas do humans need to breathe in?",
+      "options": ["Nitrogen", "Oxygen", "Carbon dioxide", "Hydrogen"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which country is known as the Land of the Rising Sun?",
+      "options": ["Nepal", "Japan", "China", "Thailand"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "A triangle has angles of 60° and 90°. What is the third angle?",
+      "options": ["40°", "30°", "60°", "90°"],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which is the highest mountain in Nepal?",
+      "options": [
+        "Mount Annapurna",
+        "Mount Dhaulagiri",
+        "Mount Everest",
+        "Mount Makalu"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Water changes into vapor by which process?",
+      "options": ["Condensation", "Freezing", "Evaporation", "Melting"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★",
+      "q": "Who wrote the national anthem of Nepal?",
+      "options": [
+        "Byakul Maila",
+        "Laxmi Prasad Devkota",
+        "Motiram Bhatta",
+        "Bhanubhakta Acharya"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★",
+      "q": "What is the smallest unit of matter?",
+      "options": ["Cell", "Atom", "Molecule", "Electron"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "What is 3/4 of 100?",
+      "options": ["25", "50", "75", "80"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which organ pumps blood throughout the body?",
+      "options": ["Brain", "Heart", "Lungs", "Liver"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★",
+      "q": "Which is the longest river in Nepal?",
+      "options": ["Koshi", "Gandaki", "Karnali", "Rapti"],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which continent is the largest in the world?",
+      "options": ["Africa", "Asia", "Europe", "Australia"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "What is the national flower of Nepal?",
+      "options": ["Rhododendron", "Jasmine", "Sunflower", "Lotus"],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "If a square’s side is 5 cm, what is its area?",
+      "options": ["10 cm²", "20 cm²", "25 cm²", "15 cm²"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which festival is called the festival of lights in Nepal?",
+      "options": ["Dashain", "Holi", "Tihar", "Teej"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which planet has rings around it?",
+      "options": ["Earth", "Mars", "Saturn", "Venus"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★",
+      "q": "Who discovered gravity?",
+      "options": ["Albert Einstein", "Isaac Newton", "Galileo", "Edison"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "What color is chlorophyll?",
+      "options": ["Blue", "Green", "Red", "Yellow"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "How many states are there in the USA?",
+      "options": ["50", "49", "52", "48"],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which direction does the sun set?",
+      "options": ["East", "West", "North", "South"],
+      "answerIndex": 1
+    },
+    {
+      "type": "gk",
+      "difficulty": "★★",
+      "q": "Which layer of the Earth do we live on?",
+      "options": ["Core", "Mantle", "Crust", "Inner core"],
+      "answerIndex": 2
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "What type of energy do we get from the Sun?",
+      "options": [
+        "Solar energy",
+        "Wind energy",
+        "Kinetic energy",
+        "Electrical energy"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "gk",
+      "difficulty": "★",
+      "q": "Which is the largest organ in the human body?",
+      "options": ["Heart", "Liver", "Skin", "Brain"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which metal is used in making coins?",
+      "options": ["Mercury", "Iron", "Copper", "Carbon"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who invented the telephone?",
+      "options": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
         "Isaac Newton",
+        "Nikola Tesla"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is H₂O commonly known as?",
+      "options": ["Oxygen", "Water", "Hydrogen", "Ice"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which direction does the sun rise from?",
+      "options": ["North", "South", "East", "West"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the sum of the first 5 even numbers?",
+      "options": ["20", "30", "40", "50"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the capital city of Nepal?",
+      "options": ["Pokhara", "Kathmandu", "Biratnagar", "Lalitpur"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which is the largest ocean on Earth?",
+      "options": [
+        "Atlantic Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean",
+        "Indian Ocean"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is a prime number among the following?",
+      "options": ["9", "15", "7", "21"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "In which province is Mount Everest located?",
+      "options": [
+        "Bagmati Province",
+        "Koshi Province",
+        "Gandaki Province",
+        "Karnali Province"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which planet is known for having the Great Red Spot?",
+      "options": ["Mars", "Jupiter", "Saturn", "Neptune"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who wrote the Ramayana in the Nepali language?",
+      "options": [
+        "Laxmi Prasad Devkota",
+        "Motiram Bhatta",
+        "Bhanubhakta Acharya",
+        "Lekhnath Paudyal"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the square root of 144?",
+      "options": ["10", "11", "12", "13"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which process turns water vapor into liquid?",
+      "options": ["Evaporation", "Condensation", "Sublimation", "Melting"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Who was the last Rana Prime Minister of Nepal?",
+      "options": [
+        "Juddha Shumsher",
+        "Chandra Shumsher",
+        "Dev Shumsher",
+        "Mohan Shumsher"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which element is essential for photosynthesis?",
+      "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the total number of provinces in Nepal?",
+      "options": ["5", "6", "7", "8"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the value of π (pi) approximately?",
+      "options": ["2.14", "3.14", "3.41", "4.13"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which is the second-highest mountain in Nepal?",
+      "options": [
+        "Mount Dhaulagiri",
+        "Mount Kanchenjunga",
+        "Mount Lhotse",
+        "Mount Makalu"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which blood cells help in clotting?",
+      "options": [
+        "Red blood cells",
+        "White blood cells",
+        "Platelets",
+        "Plasma cells"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who discovered penicillin?",
+      "options": [
+        "Alexander Fleming",
+        "Isaac Newton",
+        "Thomas Edison",
+        "Louis Pasteur"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the main source of hydroelectric power in Nepal?",
+      "options": ["Coal", "Water", "Wind", "Solar energy"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Which year did Nepal become a member of the United Nations?",
+      "options": ["1948", "1950", "1955", "1960"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Simplify: 3(2x + 5) = ?",
+      "options": ["6x + 15", "5x + 3", "6x + 5", "2x + 15"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the unit used to measure electric current?",
+      "options": ["Volt", "Watt", "Ampere", "Ohm"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Solve: 8 + 7 × 2",
+      "options": ["30", "22", "16", "24"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Find the area of a triangle with base 6 cm and height 4 cm.",
+      "options": ["12", "24", "12", "10"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is 7 × 6 ÷ 3?",
+      "options": ["14", "12", "14", "16"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Convert 0.2 to a fraction.",
+      "options": ["1/5", "1/5", "2/10", "2/5"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Find the perimeter of a rectangle with length 10 cm and width 5 cm.",
+      "options": ["15", "30", "30", "25"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Simplify: 15 - 3 × 4",
+      "options": ["12", "3", "3", "9"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Find the HCF of 16 and 24.",
+      "options": ["6", "8", "8", "4"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which planet is closest to the Sun?",
+      "options": ["Venus", "Earth", "Mercury", "Mars"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Water freezes at what temperature?",
+      "options": ["0°C", "0°C", "100°C", "32°C"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Which organ helps us breathe?",
+      "options": ["Heart", "Lungs", "Brain", "Stomach"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the chemical symbol for Oxygen?",
+      "options": ["O2", "O", "Ox", "Oy"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which force keeps us on the ground?",
+      "options": ["Friction", "Gravity", "Magnetism", "Tension"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which gas do plants release during photosynthesis?",
+      "options": ["Oxygen", "Oxygen", "Carbon dioxide", "Nitrogen"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "What type of energy is sunlight?",
+      "options": ["Thermal", "Kinetic", "Light", "Chemical"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who is the Prime Minister of Nepal?",
+      "options": [
+        "Sher Bahadur Deuba",
+        "KP Sharma Oli",
+        "Ram Chandra Poudel",
+        "B.P. Koirala"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is Nepal’s national flower?",
+      "options": ["Lotus", "Rose", "Rhododendron", "Marigold"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which river is known as the 'Saptakoshi' in Nepal?",
+      "options": ["Bagmati", "Gandaki", "Koshi", "Mechi"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Which is the highest mountain in Nepal?",
+      "options": ["Annapurna", "Kanchenjunga", "Mount Everest", "Lhotse"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which city is known as the 'City of Lakes' in Nepal?",
+      "options": ["Kathmandu", "Pokhara", "Bhaktapur", "Biratnagar"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "When is Nepal’s Republic Day celebrated?",
+      "options": ["19 Feb", "1 Jan", "29 May", "28 May"],
+      "answerIndex": 3
+    }
+  ],
+  "8-10": [
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the value of 7^2 - 3^2?",
+      "options": ["28", "40", "49", "34"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Solve for x: 5x + 3 = 18",
+      "options": ["3", "4", "5", "6"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "A triangle has angles 50° and 60°. What is the third angle?",
+      "options": ["60°", "70°", "80°", "90°"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "The perimeter of a square is 36 cm. Find its area.",
+      "options": ["81", "72", "64", "49"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Simplify: 12 × 3 ÷ 4",
+      "options": ["7", "8", "9", "10"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Find the HCF of 18 and 24.",
+      "options": ["3", "6", "12", "9"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Convert 0.75 to a fraction.",
+      "options": ["3/4", "7/5", "1/4", "5/8"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Solve: 2x - 7 = 9",
+      "options": ["7", "8", "6", "9"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Find the mean of 4, 8, 12, 16, 20.",
+      "options": ["12", "10", "14", "16"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the area of a rectangle with length 8 cm and width 5 cm?",
+      "options": ["40", "20", "30", "35"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Water boils at what temperature at sea level?",
+      "options": ["90°C", "95°C", "100°C", "105°C"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which organ in the human body pumps blood?",
+      "options": ["Lungs", "Brain", "Heart", "Liver"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "What is the chemical symbol for Gold?",
+      "options": ["Au", "Ag", "Gd", "Ga"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Photosynthesis occurs in which part of the plant?",
+      "options": ["Root", "Leaf", "Stem", "Flower"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What type of energy is stored in food?",
+      "options": ["Kinetic", "Chemical", "Thermal", "Electrical"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which gas do humans exhale?",
+      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "The Earth revolves around the Sun in how many days?",
+      "options": ["365", "360", "364", "366"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which of the following is a non-renewable energy source?",
+      "options": ["Solar", "Wind", "Coal", "Hydropower"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which part of the brain controls balance?",
+      "options": ["Cerebrum", "Cerebellum", "Brainstem", "Medulla"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who is the current President of Nepal?",
+      "options": [
+        "Ram Chandra Poudel",
+        "Bidhya Devi Bhandari",
+        "KP Sharma Oli",
+        "Sher Bahadur Deuba"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the capital of Nepal?",
+      "options": ["Pokhara", "Kathmandu", "Lalitpur", "Biratnagar"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who wrote Muna Madan?",
+      "options": [
+        "Laxmi Prasad Devkota",
+        "B.P. Koirala",
+        "Lekhnath Paudyal",
+        "Parijat"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "In which continent is Nepal located?",
+      "options": ["Africa", "Europe", "Asia", "South America"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which is the largest river in Nepal?",
+      "options": ["Bagmati", "Gandaki", "Koshi", "Mechi"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which national symbol of Nepal is also on the country’s flag?",
+      "options": ["Tiger", "Cow", "Rhododendron", "Eagle"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which Nepalese festival marks the beginning of the New Year in the Bikram Sambat calendar?",
+      "options": ["Dashain", "Tihar", "Bisket Jatra", "Maghe Sankranti"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Who was the first King of unified Nepal?",
+      "options": [
+        "B.P. Koirala",
+        "Jung Bahadur Rana",
+        "Prithvi Narayan Shah",
+        "King Tribhuvan"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which Nepalese national park is famous for the one-horned rhinoceros?",
+      "options": [
+        "Sagarmatha National Park",
+        "Annapurna Conservation Area",
+        "Chitwan National Park",
+        "Bardia National Park"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which river forms the western border of Nepal?",
+      "options": ["Mechi", "Gandaki", "Mahakali", "Koshi"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which Nepalese mountain is famous as the Sagarmatha?",
+      "options": ["Annapurna", "Kanchenjunga", "Mount Everest", "Lhotse"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Which city is called the City of Temples in Nepal?",
+      "options": ["Kathmandu", "Bhaktapur", "Lalitpur", "Pokhara"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which is the national bird of Nepal?",
+      "options": ["Crow", "Sparrow", "Danphe (Himalayan Monal)", "Eagle"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which Nepalese national holiday celebrates democracy and political freedom?",
+      "options": [
+        "Republic Day",
+        "Democracy Day",
+        "Constitution Day",
+        "Children’s Day"
+      ],
+      "answerIndex": 1
+    },
+
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "The Treaty of Versailles, signed in 1919, officially ended which major global conflict?",
+      "options": [
+        "The American Civil War",
+        "World War I",
+        "The Napoleonic Wars",
+        "The Cold War"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★★",
+      "q": "Who was the first woman to win a Nobel Prize?",
+      "options": [
+        "Rosalind Franklin",
+        "Mother Teresa",
+        "Marie Curie",
+        "Florence Nightingale"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★★",
+      "q": "The Magna Carta, signed in 1215, is a foundational document for which concept?",
+      "options": [
+        "Divine Right of Kings",
+        "The Limitation of Power under the Rule of Law",
+        "Communism",
+        "Feudal Serfdom"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "The 'Iron Curtain' described the division between which two blocs after WWII?",
+      "options": [
+        "North and South America",
+        "The Allies and the Axis",
+        "The Democratic West and the Communist East",
+        "The Northern and Southern Hemispheres"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Who was the principal author of the U.S. Declaration of Independence?",
+      "options": [
+        "George Washington",
+        "Benjamin Franklin",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "The ancient Silk Road connected which two continents?",
+      "options": [
+        "Africa and Europe",
+        "Asia and North America",
+        "Asia and Europe",
+        "Europe and Australia"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "What was the name of the Nazi regime's systematic murder of Jews during WWII?",
+      "options": [
+        "The Genocide",
+        "The Holocaust",
+        "The Pogrom",
+        "The Inquisition"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Apartheid was a system of racial segregation in which country?",
+      "options": ["India", "South Africa", "United States", "Australia"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "The Renaissance began in which modern-day country?",
+      "options": ["France", "England", "Italy", "Greece"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★★",
+      "q": "Which empire was ruled by Suleiman the Magnificent from Constantinople?",
+      "options": [
+        "The Roman Empire",
+        "The Byzantine Empire",
+        "The Ottoman Empire",
+        "The Mongol Empire"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the hardest natural substance on Earth?",
+      "options": ["Gold", "Iron", "Diamond", "Quartz"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "What is the chemical symbol for Gold?",
+      "options": ["Go", "Gd", "Ag", "Au"],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What process do plants use to make food from sunlight?",
+      "options": [
+        "Respiration",
+        "Photosynthesis",
+        "Transpiration",
+        "Digestion"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "What branch of mathematics deals with triangles?",
+      "options": ["Algebra", "Calculus", "Geometry", "Trigonometry"],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the smallest unit of life?",
+      "options": ["Atom", "Molecule", "Cell", "Tissue"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Which theory describes the universe's origin from a single point?",
+      "options": [
+        "String Theory",
+        "Big Bang Theory",
+        "Theory of Relativity",
+        "Steady State Theory"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★★",
+      "q": "What is the unit of electrical resistance?",
+      "options": ["Volt", "Amp", "Ohm", "Watt"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "What was the name of the ancient supercontinent?",
+      "options": ["Laurasia", "Gondwana", "Pangaea", "Eurasia"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Which subatomic particle has a negative charge?",
+      "options": ["Proton", "Neutron", "Electron", "Nucleus"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★★",
+      "q": "CRISPR is a technology related to what?",
+      "options": [
+        "Space travel",
+        "Genetic engineering",
+        "Renewable energy",
+        "Internet speed"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the world's longest river?",
+      "options": [
+        "Amazon River",
+        "Mississippi River",
+        "Nile River",
+        "Yangtze River"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Where is the Mariana Trench, the deepest ocean point?",
+      "options": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is a piece of land almost surrounded by water called?",
+      "options": ["Isthmus", "Archipelago", "Peninsula", "Island"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What are the two main gases in Earth's atmosphere?",
+      "options": [
+        "Oxygen and Carbon Dioxide",
+        "Nitrogen and Oxygen",
+        "Hydrogen and Helium",
+        "Nitrogen and Carbon Dioxide"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★★",
+      "q": "Ottawa, the capital of Canada, is in which province?",
+      "options": ["Quebec", "British Columbia", "Ontario", "Alberta"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the largest desert in the world?",
+      "options": [
+        "Gobi Desert",
+        "Sahara Desert",
+        "Arabian Desert",
+        "Kalahari Desert"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "The Andes mountain range is on which continent?",
+      "options": ["North America", "Asia", "Africa", "South America"],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the gradual warming of the Earth's climate called?",
+      "options": [
+        "Ozone Depletion",
+        "Global Warming",
+        "Acid Rain",
+        "Deforestation"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which country is both a continent and an island?",
+      "options": ["New Zealand", "Indonesia", "Australia", "Greenland"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the line at 0 degrees longitude called?",
+      "options": [
+        "Equator",
+        "Tropic of Cancer",
+        "Prime Meridian",
+        "International Date Line"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Who wrote 'The Iliad' and 'The Odyssey'?",
+      "options": ["Virgil", "Socrates", "Homer", "Plato"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "In 'Romeo and Juliet,' what family is Romeo from?",
+      "options": ["Capulet", "Montague", "Shakespeare", "Verona"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is a comparison using 'like' or 'as' called?",
+      "options": ["Metaphor", "Simile", "Hyperbole", "Onomatopoeia"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who is the author of the 'Harry Potter' series?",
+      "options": [
+        "J.R.R. Tolkien",
+        "J.K. Rowling",
+        "C.S. Lewis",
+        "Stephenie Meyer"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Who wrote 'The Great Gatsby'?",
+      "options": [
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "F. Scott Fitzgerald",
+        "Mark Twain"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "In 'Animal Farm,' what animal is Napoleon?",
+      "options": ["Horse", "Dog", "Pig", "Donkey"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the main character of a story called?",
+      "options": ["Antagonist", "Narrator", "Protagonist", "Deuteragonist"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which novel features the lawyer Atticus Finch?",
+      "options": [
+        "The Catcher in the Rye",
+        "To Kill a Mockingbird",
+        "Lord of the Flies",
+        "Of Mice and Men"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who created the detective Sherlock Holmes?",
+      "options": [
+        "Agatha Christie",
+        "Charles Dickens",
+        "Arthur Conan Doyle",
+        "Edgar Allan Poe"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "'Don Quixote' is a classic novel from which country?",
+      "options": ["France", "Italy", "Portugal", "Spain"],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the Japanese art of paper folding called?",
+      "options": ["Kirigami", "Origami", "Ikebana", "Manga"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★★",
+      "q": "Who painted the ceiling of the Sistine Chapel?",
+      "options": ["Leonardo da Vinci", "Raphael", "Donatello", "Michelangelo"],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "In music, what is the speed of a piece called?",
+      "options": ["Volume", "Pitch", "Tempo", "Timbre"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What international organization was founded after WWII to promote peace?",
+      "options": [
+        "The European Union",
+        "The United Nations",
+        "The League of Nations",
+        "NATO"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which platform is known for short-form videos and was originally Douyin?",
+      "options": ["Instagram", "Snapchat", "TikTok", "YouTube Shorts"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the currency of Japan?",
+      "options": ["Yuan", "Won", "Yen", "Ringgit"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who developed the theory of relativity?",
+      "options": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Stephen Hawking",
+        "Niels Bohr"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "In which sport is a 'slam dunk' a key move?",
+      "options": ["Volleyball", "Basketball", "Tennis", "Football"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What does NASA stand for?",
+      "options": [
+        "National Astronomical and Science Association",
+        "National Aeronautics and Space Administration",
+        "North American Space Agency",
+        "New Air and Space Administration"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which youth-led movement addresses climate change?",
+      "options": [
+        "Black Lives Matter",
+        "Me Too",
+        "Fridays for Future",
+        "Extinction Rebellion"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who is known as the 'Father of the Computer'?",
+      "options": ["Alan Turing", "Charles Babbage", "Bill Gates", "Steve Jobs"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the chemical symbol for gold?",
+      "options": ["Ag", "Au", "Pt", "Gd"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which planet is known as the 'Red Planet'?",
+      "options": ["Mercury", "Venus", "Earth", "Mars"],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who discovered the law of gravity?",
+      "options": ["Galileo", "Isaac Newton", "Einstein", "Pascal"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the largest organ in the human body?",
+      "options": ["Liver", "Brain", "Skin", "Heart"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "In which year did World War II end?",
+      "options": ["1939", "1945", "1950", "1960"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who wrote the novel 1984?",
+      "options": [
+        "George Orwell",
+        "Mark Twain",
+        "William Shakespeare",
+        "Charles Dickens"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the capital city of Australia?",
+      "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the SI unit of force?",
+      "options": ["Joule", "Newton", "Watt", "Pascal"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which element has the atomic number 1?",
+      "options": ["Oxygen", "Helium", "Hydrogen", "Nitrogen"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who was the first person to step on the Moon?",
+      "options": [
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "John Glenn"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the hardest natural substance on Earth?",
+      "options": ["Iron", "Diamond", "Gold", "Quartz"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which gas do plants absorb during photosynthesis?",
+      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who painted the Mona Lisa?",
+      "options": [
+        "Leonardo da Vinci",
+        "Pablo Picasso",
+        "Vincent van Gogh",
+        "Michelangelo"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the longest river in the world?",
+      "options": ["Amazon", "Nile", "Mississippi", "Yangtze"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the study of earthquakes called?",
+      "options": ["Geology", "Seismology", "Ecology", "Meteorology"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who was the first President of the United States?",
+      "options": [
+        "Abraham Lincoln",
+        "George Washington",
+        "John Adams",
+        "Thomas Jefferson"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What does DNA stand for?",
+      "options": [
+        "Deoxyribonucleic acid",
+        "Dioxyribonitric acid",
+        "Dinucleic acid",
+        "Deoxyribose agent"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which continent has the largest population?",
+      "options": ["Africa", "Europe", "Asia", "South America"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the capital city of Canada?",
+      "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Who invented the telephone?",
+      "options": [
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "James Watt",
+        "Nikola Tesla"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which blood group is known as the universal donor?",
+      "options": ["A", "B", "AB", "O negative"],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the currency of Japan?",
+      "options": ["Yuan", "Yen", "Won", "Ringgit"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who is known as the 'Father of Modern Physics'?",
+      "options": [
+        "Isaac Newton",
+        "Albert Einstein",
         "Galileo Galilei",
         "Niels Bohr"
       ],
       "answerIndex": 1
     },
     {
-      "type": "gk",
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the chemical formula for table salt?",
+      "options": ["NaCl", "KCl", "Na₂CO₃", "HCl"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
       "difficulty": "★★",
-      "q": "Which element has the chemical symbol 'Fe'?",
-      "options": ["Fluorine", "Iron", "Fermium", "Francium"],
+      "q": "In which country were the Olympic Games first held?",
+      "options": ["China", "Greece", "Italy", "France"],
       "answerIndex": 1
     },
     {
-      "type": "logic",
+      "type": "simple",
+      "difficulty": "★",
+      "q": "Which metal is liquid at room temperature?",
+      "options": ["Iron", "Mercury", "Silver", "Zinc"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "What is the largest desert in the world?",
+      "options": ["Sahara", "Gobi", "Arabian", "Kalahari"],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
       "difficulty": "★★★",
-      "q": "If today is Wednesday, what day will it be 10 days from now?",
-      "options": ["Saturday", "Sunday", "Monday", "Friday"],
+      "q": "What is the speed of light in vacuum (approx.)?",
+      "options": ["3 × 10⁵ m/s", "3 × 10⁶ m/s", "3 × 10⁷ m/s", "3 × 10⁸ m/s"],
       "answerIndex": 3
     },
     {
-      "type": "logic",
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Which planet has the most moons?",
+      "options": ["Earth", "Jupiter", "Saturn", "Neptune"],
+      "answerIndex": 1
+    },
+    {
+      "type": "simple",
+      "difficulty": "★★",
+      "q": "Who discovered penicillin?",
+      "options": [
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Marie Curie",
+        "Edward Jenner"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the powerhouse of the cell?",
+      "options": ["Nucleus", "Ribosome", "Mitochondria", "Cytoplasm"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the largest ocean in the world?",
+      "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+      "answerIndex": 3
+    },
+    {
+      "type": "simple",
+      "difficulty": "★",
+      "q": "What is the boiling point of water in Celsius?",
+      "options": ["0 °C", "50 °C", "100 °C", "120 °C"],
+      "answerIndex": 2
+    },
+    {
+      "type": "simple",
       "difficulty": "★★★",
-      "q": "In a code, CAT = DBU. Using same pattern, DOG = ?",
-      "options": ["EOG", "EPH", "ENF", "EPH"],
+      "q": "Who developed the theory of evolution by natural selection?",
+      "options": [
+        "Gregor Mendel",
+        "Charles Darwin",
+        "Isaac Newton",
+        "Robert Hooke"
+      ],
       "answerIndex": 1
     }
   ]
